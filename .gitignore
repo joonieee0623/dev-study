@@ -1,102 +1,142 @@
-# Byte-compiled / optimized / DLL files
+
+# ==============================
+# Environment & Secrets
+# ==============================
+.env
+.env.*
+!.env.example
+db_config.py
+secrets.txt
+
+# ==============================
+# Python
+# ==============================
 __pycache__/
 *.py[cod]
 *$py.class
-
-# C extensions
 *.so
-
-# Distribution / packaging
 .Python
+*.egg-info/
+*.egg
+.eggs/
+.installed.cfg
+MANIFEST
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+.ENV/
+.env/
+penv/
+jenv/
+env.bak/
+venv.bak/
+
+# Build & Packaging
 build/
-develop-eggs/
 dist/
+develop-eggs/
 downloads/
 eggs/
-.eggs/
 lib/
 lib64/
 parts/
 sdist/
 var/
-*.egg-info/
-.installed.cfg
-*.egg
-MANIFEST
-
-# Virtual environments
-venv/
-ENV/
-env/
-.venv/
-.ENV/
-.env/
-env.bak/
-venv.bak/
-
-# PyInstaller
-#  Usually contains build artifacts from PyInstaller
 *.manifest
 *.spec
-
-# Installer logs
 pip-log.txt
 pip-delete-this-directory.txt
 
-# Unit test / coverage reports
+# ==============================
+# Testing & Cache
+# ==============================
 htmlcov/
 .tox/
 .nox/
 .coverage
 .coverage.*
-.cache
+.cache/
 nosetests.xml
 coverage.xml
 *.cover
 .hypothesis/
 .pytest_cache/
-
-# Pyre type checker
 .pyre/
-
-# MyPy
 .mypy_cache/
 .dmypy.json
 dmypy.json
+.ipynb_checkpoints/
 
-# PyCharm
+# ==============================
+# Node.js & React
+# ==============================
+node_modules/
+.next/
+out/
+.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ==============================
+# Django
+# ==============================
+db.sqlite3
+media/
+staticfiles/
+
+# ==============================
+# IDE & OS
+# ==============================
 .idea/
-
-# VS Code
 .vscode/
-
-# Jupyter Notebook
-.ipynb_checkpoints
-
-# macOS
 .DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
 
-# dotenv
-.env
-.env.*
-!.env.example
-
-# Logs
+# ==============================
+# Logs & Local Data
+# ==============================
 *.log
-
-# SQLite
 *.sqlite3
-
-# Local test databases or data
 *.db
 *.h5
 *.hdf5
-secrets.txt
-ch07/fine_tuned_model/
-ch08/adas/results/
+*.csv
+*.xlsx
+*.xls
+uploaded.pdf
+
+# ==============================
+# Installers & Archives
+# ==============================
+*.exe
+*.msi
+*.zip
+*.7z
+*.iso
+poppler-*/
+
+# ==============================
+# AI Training & Outputs
+# ==============================
+ai-fundamentals/ch07/fine_tuned_model/
+ai-fundamentals/ch08/adas/results/
 ragtest/
 
+# ==============================
+# Practice-specific
+# ==============================
+react/react/r01-base/
 
+# ==============================
 # uv
+# ==============================
 .python-version
-# Note: uv.lock should typically be committed for reproducible builds
+# Preserve existing AI study files
+!ai-fundamentals/**/*.csv
+!ai-fundamentals/pytest.ini
